@@ -1,4 +1,4 @@
-# 01. Contexto del proyecto
+# 1.1. Contexto del proyecto
 
 El presente proyecto tiene como objetivo describir los requisitos, procesos y funcionalidades del Sistema de Gestión Académica desarrollado para el CEP 62.
 
